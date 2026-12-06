@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian-950: #07090d;
+  --color-obsidian-900: #0c1017;
+  --color-obsidian-850: #121822;
+  --color-obsidian-800: #18202d;
+  --color-slate-steel-400: #94a3b8;
+  --color-slate-steel-300: #cbd5e1;
+  --color-ice-100: #f1f5f9;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #07090d;
+    color: #f1f5f9;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle glassmorphism utility consistent with monochrome slate/noir/white aesthetic */
+.glass-surface {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(148, 163, 184, 0.03) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-surface-strong {
+  background: linear-gradient(
+    155deg,
+    rgba(24, 32, 45, 0.82) 0%,
+    rgba(10, 13, 20, 0.9) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

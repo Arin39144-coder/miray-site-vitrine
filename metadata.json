@@ -1,0 +1,6 @@
+{
+  "name": "MIRAY — Extension Chrome IA",
+  "description": "MIRAY est une extension navigateur minimaliste pilotée au clavier (Alt + V et Espace) pour analyser vos pages, vous guider et agir en un instant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
